@@ -4,5 +4,5 @@ Nowadays, the number of people who enjoy watching films is increasing, each pers
 
 # Vision
  
-For movie enthusiasts who desire to share, exchange their knowledge and interest, and make the scope of film discovery more open.  
+For movie enthusiasts who desire to share, exchange their knowledge and interest, and make the scope of film discovery more open. 
 WongNung is a community-driven review-aggregation web application for films where users can read, post reviews, and discover groups of users (fandom) with similar film preferences. This allows users to join those fandoms to discover films that are reviewed by the members and keep themselves personalized to their film preferences. Unlike other film review aggregation sites, i.e. IMDb, and Rotten Tomatoes, our focus is on community-based reviews and personalization to readers that enable users to join fandom and receive content that matches their film preferences.  
