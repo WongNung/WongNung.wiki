@@ -2,8 +2,10 @@
 This is a wiki containing documentation for WongNung repository
 
 ## Documents
-* [[Figma Mockup]]
 * [[Vision Statement]]
 * [[Requirements]]
+
+## External Links
+* [[Figma Mockup]]
 * [[Trello Taskboard]]
 
