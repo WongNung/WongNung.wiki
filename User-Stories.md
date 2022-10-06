@@ -24,9 +24,10 @@ I want to find somebody else that has the same film preferences as mine, so that
 
 ---
 
-## User Story 3
+## Considering a Film to Watch
 
-As a ???,
+As someone who wishes to watch a specific film,<br>
+I want to know more about the film beforehand and read other people's perspectives in that film, so that I can decide if I want to watch it.
 
 ### Acceptance Criteria
-- [ ] Criteria
+- [ ] Given that I visit the application, when I search for a specific film, then the application should show the information and reviews of that film.
