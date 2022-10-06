@@ -16,8 +16,8 @@ I want to find other people that have similar film preferences as mine, so that 
 
 ### Acceptance Criteria
 - [ ] Given that I have my film preferences, when I visit the application, then I can see group recommendations based on my preferences.
-- [ ] Given that I see a group recommendation, when I visit the group page, then I can see member’s reviews and can join the group. 
-- [ ] Given that I joined the group, when I post a review, then I can add the group tag to the review and the review is added to the group page.
+- [ ] Given that I see a group recommendation, when I visit that group's page, then I can see members' reviews and I can join that group. 
+- [ ] Given that I joined the group, when I post a review, then I can add the group's tag to the review and the review is added to the group's page.
 
 ---
 
