@@ -21,7 +21,6 @@ I want to find somebody else that has the same film preferences as mine, so that
 - [ ] Given that I see a group recommendation, when I visit the group page, then I can see member’s reviews and can join the group. 
 - [ ] Given that I joined the group, when I post a review, then I can add the group tag to the review and the review is added to the group page.
 
-
 ---
 
 ## Considering a Film to Watch
@@ -31,3 +30,14 @@ I want to know more about the film beforehand and read other people's perspectiv
 
 ### Acceptance Criteria
 - [ ] Given that I visit the application, when I search for a specific film, then the application should show the information and reviews of that film.
+
+---
+
+## Discovering New Films to See Later
+
+As a film lover,
+I want to find new films to watch later, so that i can later add to my list to watch them later.
+
+### Acceptance Criteria
+- [ ] Given that I visit the homepage while I’m authenticated, when I scroll down the page, then I can see a feed containing reviews and films.
+- [ ] Given that I see an interesting film, when I add it to my list, then it will be saved in that list and I can visit that list later on.
