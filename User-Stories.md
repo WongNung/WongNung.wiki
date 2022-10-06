@@ -1,20 +1,26 @@
 _W.I.P._
 
-## User Story 1
+## Reviewing a Film
 
-As a ???,
+As a film critic,<br>
+I want to share and discuss my opinions of a film I watched with everyone else, so that everyone else acknowledges my perspective of a film and can exchange opinions based on my review.
 
 ### Acceptance Criteria
-- [ ] Criteria
+- [ ] Given that I visit the application and view a film, when I write and submit my review, then everyone else on the application can see my review.
+- [ ] Given that I posted my review, when I revisit my review, then I can see my review’s upvotes, downvotes and comments by other people.
 
 ---
 
-## User Story 2
+## Discovering Community with Same Tastes
 
-As a ???,
+As someone with specific tastes on film,<br>
+I want to find somebody else that has the same film preferences as mine, so that I can follow other people’s recommendations on films.
 
 ### Acceptance Criteria
-- [ ] Criteria
+- [ ] Given that I have a film preference, when I visit the application, then I can see group recommendations based on my preference.
+- [ ] Given that I see a group recommendation, when I visit the group page, then I can see member’s reviews and can join the group. 
+- [ ] Given that I joined the group, when I post a review, then I can add the group tag to the review and the review is added to the group page.
+
 
 ---
 
