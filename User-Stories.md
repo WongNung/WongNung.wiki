@@ -1,5 +1,3 @@
-_W.I.P._
-
 ## Reviewing a Film
 
 As a film critic,<br>
