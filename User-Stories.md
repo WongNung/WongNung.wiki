@@ -4,10 +4,23 @@ _W.I.P._
 
 As a ???,
 
+### Acceptance Criteria
+- [ ] Criteria
+
 ---
+
+## User Story 2
+
+As a ???,
 
 ### Acceptance Criteria
 - [ ] Criteria
 
-## User Story 2
+---
+
 ## User Story 3
+
+As a ???,
+
+### Acceptance Criteria
+- [ ] Criteria
