@@ -12,10 +12,10 @@ I want to share and discuss my opinions of a film I watched with everyone else, 
 ## Discovering Community with Same Tastes
 
 As someone with specific tastes on film,<br>
-I want to find somebody else that has the same film preferences as mine, so that I can follow other people’s recommendations on films.
+I want to find other people that have similar film preferences as mine, so that I can specifically find films that I might like.
 
 ### Acceptance Criteria
-- [ ] Given that I have a film preference, when I visit the application, then I can see group recommendations based on my preference.
+- [ ] Given that I have my film preferences, when I visit the application, then I can see group recommendations based on my preferences.
 - [ ] Given that I see a group recommendation, when I visit the group page, then I can see member’s reviews and can join the group. 
 - [ ] Given that I joined the group, when I post a review, then I can add the group tag to the review and the review is added to the group page.
 
