@@ -14,3 +14,19 @@ Prototyping a working web application with basic components for a review-aggrega
 2. Film details page display the film data correctly.
 3. Reviews are listed in the film details page.
 4. Users can create, edit, delete reviews.
+
+# Retrospective
+### What went right?
+* We completed all requirements.
+* We have a good division of work within the team.
+* Our web page UI looks close to our mockup.
+* When an error occurs in our work, our team can quickly resolve the issues. 
+
+### What went wrong?
+* We should not expand our iteration to 2 weeks long 
+* We underestimated the complexity of our work.
+* On rare occasions, the TMDB API is slow.
+
+### What to do to improve?
+* We should develop better time management for features.
+* Break down features for better time estimation.
