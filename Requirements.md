@@ -2,7 +2,7 @@
 
 1. Anyone can search for any film.
 2. Anyone can view reviews for any film.
-3. Anyone can view specific film details (imported data from OMDB API).
+3. Anyone can view specific film details (imported data from TMDB API).
 4. Authenticated members can create and publish reviews for any film.
 5. Authenticated members can upvote or downvote other members’ reviews for any film.
 6. Authenticated members can flag any reviews for a report to administrators.
