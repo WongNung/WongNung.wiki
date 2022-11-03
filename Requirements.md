@@ -11,6 +11,6 @@
 9. Authenticated members can create, edit and delete Bookmark to contain reviews, films, and fandoms
 10. Authenticated members can modify their profiles.
     - Change their display name
-    - Change their profile picture
+    - Change their profile color
 11. Administrators can delete reviews and groups.
 12. Administrators can disable user accounts.
