@@ -5,7 +5,7 @@ I want to share and discuss my opinions of a film I watched with everyone else, 
 
 ### Acceptance Criteria
 - [ ] Given that I visit the application and view a film, when I write and submit my review, then everyone else on the application can see my review.
-- [ ] Given that I posted my review, when I revisit my review, then I can see my review’s upvotes, downvotes and comments by other people.
+- [ ] Given that I posted my review, when I revisit my review, then I can see my review’s upvotes and downvotes by other people.
 
 ---
 
