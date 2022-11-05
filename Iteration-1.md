@@ -13,7 +13,7 @@ Prototyping a working web application with basic components for a review-aggrega
 1. Search widget works as intended.
 2. Film details page display the film data correctly.
 3. Reviews are listed in the film details page.
-4. Users can create, edit, delete reviews.
+4. Users can create reviews.
 
 # Retrospective
 ### What went right?
