@@ -13,4 +13,16 @@ Prototyping another killer feature of this application, the Fandom feature; A fe
 3. Film, Review and Fandom can be saved (bookmarkable)
 
 # Retrospective
-*To be added.*
+## What went right?
+* Most of the features are working according to our requirements. Our project may be seeing light in the next iteration or two.
+* Backend and frontend still uses pair programming which is proven to be the most efficient way to work on a group of features.
+* From last iteration that code coverage is hidden, after setting minimum goal for coverage, we are encouraged to make more tests.
+
+## What went wrong?
+* One of the features is pushed to next iteration due to less time to work on project this week.
+* Some of the features and commits skipped code review, this might come back to be problems later.
+* Django tests only test views on loaded but not waited. So, HTMX-based views cannot truly be tested. End-to-end testing is required.
+
+## What to do to improve?
+* Embrace code review more and make sure that source code conforms to our standards.
+* Study web automation tools such as Selenium for E2E testing.
