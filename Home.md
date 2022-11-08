@@ -20,4 +20,4 @@ This is a wiki containing documentation for WongNung repository
 * [[Iteration 4]]
 
 ## Code Review Reports
-
+* [Report 1](https://docs.google.com/document/d/1uiAUfniVvTr7LjQIQBtpdlfuSDiPd46ee9qsj2uX46E/edit?usp=sharing)
