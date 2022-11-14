@@ -17,6 +17,11 @@ Improve one of the killer features of this application, **feed**, to be the more
 # Retrospective
 ## What went right?
 * The project is in its best state. Most of the features are now working like what the team imagined. We were able to meet the requirements and user stories.
-* 
+* Implementation of the features in this iteration were pretty much done. ...(see What went wrong?)
+
 ## What went wrong?
+* We decided to polish those implementations so that they would be better. For now, some of those features are not applied into the iteration.
+
 ## What to do to improve?
+* Stop underestimating the amount of work needed for features. When basic implementation is done, it will always require more refining.
+* Coverage is declining; in the next iteration, it will be a great opportunity to write tests to cover most of the project.
