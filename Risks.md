@@ -6,7 +6,7 @@ To fix this, instead of letting everyone do their jobs separately. Members are e
 
 ## `htmx` messes up our HTML layouts/files.
 
-`htmx` didn't mess up what the HTML files supposed to look like. It was most likely how the developers decided to use it. The downside of how we use `htmx` within our tech stack is that: with how Django supposed to return responses from server to client is by using "views," it made us write HTML strings to be responses for `htmx`-requests. **This is not ideal.** (We're still trying to come up with a concrete solution)
+`htmx` didn't mess up what the HTML files supposed to look like. It was most likely how the developers decided to use it. The downside of how we use `htmx` within our tech stack is that: with how Django supposed to return responses from server to client is by using "views." We didn't have to write htmx in Python-side anymore. We think about modularity of HTML files and decided to split some large chunks of HTML to smaller components.
 
 ## Do our team need to pay for hosting?
 
