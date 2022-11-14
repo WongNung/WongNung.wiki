@@ -16,5 +16,7 @@ Improve one of the killer features of this application, **feed**, to be the more
 
 # Retrospective
 ## What went right?
+* The project is in its best state. Most of the features are now working like what the team imagined. We were able to meet the requirements and user stories.
+* 
 ## What went wrong?
 ## What to do to improve?
