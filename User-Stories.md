@@ -34,7 +34,7 @@ I want to know more about the film beforehand and read other people's perspectiv
 ## Discovering New Films to See Later
 
 As a film lover,
-I want to find new films to watch later, so that i can later add to my list to watch them later.
+I want to find new films to watch later, so that I can later add to my list to watch them later.
 
 ### Acceptance Criteria
 - [ ] Given that I visit the homepage while I’m authenticated, when I scroll down the page, then I can see a feed containing reviews and films.
