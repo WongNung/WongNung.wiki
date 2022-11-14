@@ -9,7 +9,7 @@ I want to share and discuss my opinions of a film I watched with everyone else, 
 
 ---
 
-## Discovering Community with Same Tastes
+## Discovering Community with Similar Tastes
 
 As someone with specific tastes on film,<br>
 I want to find other people that have similar film preferences as mine, so that I can specifically find films that I might like.
