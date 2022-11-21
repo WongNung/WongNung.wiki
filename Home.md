@@ -19,6 +19,7 @@ This is a wiki containing documentation for WongNung repository
 * [[Iteration 3]]
 * [[Iteration 4]]
 * [[Iteration 5]]
+* [[Iteration 6]] *(Epilogue)*
 
 ## Code Review Reports
 > Please refer the defect codes to the Code Review Manual.
