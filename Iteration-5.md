@@ -15,3 +15,19 @@ The project is currently in need of refinement. For this iteration the team will
 4. Wiki must contain Q&A for user troubleshooting.
 5. Dockerfile (and docker-compose.yml) must be able to create a usable Docker container.
 6. The application is deployed on the internet and anyone can access it.
+
+# Retrospective
+## What went right?
+* Our end-to-end tests cover most of the usage scenarios.
+* Code coverage is in a good looking state, 94% at the current time.
+* We can use Docker Compose to deploy our application with just 2 commands.
+* Our application is now hosted at https://wongnung.com!
+
+## What went wrong?
+* We forcefully extended this iteration by 2 days, which is not ideal.
+* We were running late with this iteration, documents were not done and wiki doesn't have a Q&A section.
+
+## What to do to improve?
+* We should continue to make more tests to make our features covered.
+* We need to hurry up and work on the project documentation.
+* We need to plan and find a suitable time to do another code review!
