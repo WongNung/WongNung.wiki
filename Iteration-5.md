@@ -19,6 +19,7 @@ The project is currently in need of refinement. For this iteration the team will
 # Retrospective
 ## What went right?
 * Our end-to-end tests cover most of the usage scenarios.
+  * The tests were able to run on local machine, CI and production server.
 * Code coverage is in a good looking state, 94% at the current time.
 * We can use Docker Compose to deploy our application with just 2 commands.
 * Our application is now hosted at https://wongnung.com!
