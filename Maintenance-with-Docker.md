@@ -12,6 +12,13 @@ To start the server again after taking down the containers, run this command in 
 docker compose up -d
 ```
 
+## Enter the container
+If you need to enter the container whatsoever, run this command:
+```sh
+docker exec -it wongnung-app-1 /bin/bash
+```
+Most Linux utilities are available in the container, also includes `python` and `vi`.
+
 ## Maintain changes to container (while Shutdown-Start)
 Use these commands instead:
 ```sh
