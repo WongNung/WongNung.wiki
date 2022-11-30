@@ -7,6 +7,7 @@ This is a wiki containing documentation for WongNung repository
 * [[Risks]]
 * [[User Stories]]
 * [Code Review Manual](https://docs.google.com/document/d/1XDamn5wCBJlrlPtKSSMrPinCOT5MG81cY4HmyBqZyzc/edit?usp=drivesdk)
+* [Presentation Slide](https://docs.google.com/presentation/d/1VxoxYL5kORUzNSUNR08L4ERy82WVpBkUhsGm2NMbRTg/edit?usp=sharing)
 
 ## Design Documents
 * [Figma Mockup](https://www.figma.com/file/UFeSBRm7El6wdQDS26QLFZ/mockup?node-id=1%3A2)
